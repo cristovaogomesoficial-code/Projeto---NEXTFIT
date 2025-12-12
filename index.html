@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ACADEMIA-Nextfit</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="fonts.googleapis.com" rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <!-- CABEÇALHO/NAVEGAÇÃO -->
+    <header>
+      <div class="container">
+        <div class="logo">NEXTFIT</div>
+        <nav>
+          <ul>
+            <li><a href="#home">Início</a></li>
+            <li><a href="#services">Serviços</a></li>
+            <li><a href="#schedule">Horários</a></li>
+            <li><a href="#plans">Planos</a></li>
+            <li><a href="#contact">Contato</a></li>
+          </ul>
+        </nav>
+        <button class="cta-button">Agende Aula Experimental!</button>
+      </div>
+    </header>
+    <!-- Carousel -->
+    <div
+      id="meuCarousel"
+      class="carousel slide"
+      data-bs-ride="carousel"
+      data-bs-interval="3000"
+    >
+      <!-- Indicadores (bolinhas) -->
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#meuCarousel"
+          data-bs-slide-to="0"
+          class="active"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#meuCarousel"
+          data-bs-slide-to="1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#meuCarousel"
+          data-bs-slide-to="2"
+        ></button>
+      </div>
+      <!-- Slides (imagens) -->
+      <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <img
+            src="https://cdn.prod.website-files.com/64dd05b33f019f79a7ec8f43/6706e956ec7f40d4c73ff174_aparelhos-de-academia.webp"
+            class="d-block w-100"
+            alt="Slide 1"
+          />
+        </div>
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <img
+            src="https://cdn.prod.website-files.com/64dd05b33f019f79a7ec8f43/6706e3a769408c6badc0589f_tipos-de-peso-de-academia.webp"
+            class="d-block w-100"
+            alt="Slide 2"
+          />
+        </div>
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <img
+            src="https://diariodocomercio.com.br/wp-content/uploads/2024/08/Diario-do-Comercio-25.jpg"
+            class="d-block w-100"
+            alt="Slide 3"
+          />
+        </div>
+      </div>
+      <!-- Controles (setas) -->
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#meuCarousel"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#meuCarousel"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon"></span>
+        <span class="visually-hidden">Próximo</span>
+      </button>
+    </div>
+
+    <!-- SEÇÃO PRINCIPAL (HOME) -->
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Alcance Seu Potencial Máximo</h1>
+        <p>
+          Treine conosco e transforme seu corpo e sua mente. Equipamentos de
+          ponta e profissionais qualificados.
+        </p>
+        <a href="#plans" class="main-cta-button">Ver Planos</a>
+      </div>
+    </section>
+
+    <!-- SEÇÃO DE SERVIÇOS -->
+    <section id="services" class="section-padded">
+      <div class="container">
+        <h2>Nossos Serviços</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <h3>Musculação</h3>
+            <p>Equipamentos modernos e área de pesos livres.</p>
+          </div>
+          <div class="service-card">
+            <h3>Aulas Coletivas</h3>
+            <p>Zumba, Spinning, Yoga e muito mais.</p>
+          </div>
+          <div class="service-card">
+            <h3>Personal Trainer</h3>
+            <p>Treinamento individualizado e focado em resultados.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO DE HORÁRIOS (Exemplo simples, requer JS para interatividade real) -->
+    <section id="schedule" class="section-padded bg-light">
+      <div class="container">
+        <h2>Horários das Aulas</h2>
+        <p>Confira nossa grade semanal de aulas.</p>
+        <!-- Tabela simples de exemplo -->
+        <table>
+          <thead>
+            <tr>
+              <th>Aula</th>
+              <th>Segunda</th>
+              <th>Quarta</th>
+              <th>Sexta</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Yoga (8h)</td>
+              <td>Instrutor A</td>
+              <td>Instrutor A</td>
+              <td>Instrutor B</td>
+            </tr>
+            <tr>
+              <td>Spinning (18h)</td>
+              <td>Instrutor C</td>
+              <td>Instrutor C</td>
+              <td>Instrutor D</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SEÇÃO DE PLANOS -->
+    <section id="plans" class="section-padded">
+      <div class="container">
+        <h2>Escolha Seu Plano Ideal</h2>
+        <div class="plans-grid">
+          <div class="plan-card">
+            <h3>Plano Básico</h3>
+            <p class="price">R$ 99/mês</p>
+            <ul>
+              <li>Acesso Musculação</li>
+              <li>Horário Restrito</li>
+            </ul>
+            <a href="#" class="plan-cta">Assinar Agora</a>
+          </div>
+          <div class="plan-card featured">
+            <h3>Plano Premium</h3>
+            <p class="price">R$ 149/mês</p>
+            <ul>
+              <li>Acesso Total</li>
+              <li>Aulas Coletivas</li>
+              <li>Armário Incluso</li>
+            </ul>
+            <a href="#" class="plan-cta">Assinar Agora</a>
+          </div>
+          <div class="plan-card">
+            <h3>Plano Anual</h3>
+            <p class="price">R$ 1099/ano</p>
+            <ul>
+              <li>Tudo do Premium</li>
+              <li>1 Mês Grátis</li>
+            </ul>
+            <a href="#" class="plan-cta">Assinar Agora</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO DE CONTATO -->
+    <section id="contact" class="section-padded bg-light">
+      <div class="container">
+        <h2>Entre em Contato</h2>
+        <p>Visite-nos ou mande uma mensagem!</p>
+        <div class="contact-info">
+          <p><strong>Telefone/WhatsApp:</strong> (85) 99090.9090</p>
+          <p><strong>Endereço:</strong> Rua da Raquel, 124, Cidade - CE</p>
+          <p><strong>Email:</strong> contato@nextfit.com.br</p>
+        </div>
+        <!-- Formulário Simples -->
+        <form>
+          <input type="text" placeholder="Seu Nome" />
+          <input type="email" placeholder="Seu Email" />
+          <textarea placeholder="Sua Mensagem"></textarea>
+          <button type="submit" class="cta-button">Enviar Mensagem</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+      <div class="container">
+        <p>
+          &copy; 2025 NEXTFIT. Todos os direitos reservados. <br />Desenvolvido
+          com HTML, CSS e JS.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
